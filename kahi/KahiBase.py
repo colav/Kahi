@@ -198,6 +198,12 @@ class KahiBase:
             "authors": [],
             "ranking": [],
             "groups": [],
+            "applicants": [],
+            "date_filed": None,
+            "year_filed": None,
+            "date_published": None,
+            "year_published": None,
+            "jurisdiction": None,
             "primary_topic": {},
             "topics": [],
         }

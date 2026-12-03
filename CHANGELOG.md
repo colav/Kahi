@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.8 - 2026-12-03
+
+- Add `applicants`, `date_filed`, `year_filed`, `date_published`,
+  `year_published` and `jurisdiction` to the empty patent template.
+  `applicants` has the shape of an author affiliation plus provenance
+  (`{id, name, types, source, provenance}`, `id: null` when the declared name
+  does not resolve to one affiliation); dates are epochs like
+  `works.date_published`; `jurisdiction` is the ISO 3166-1 alpha-2 code of the
+  office (the Lens term). OpenAlex has no patents, so the names follow the Kahi
+  works schema and the Lens patent record.
+
 ## 0.1.7 - 2026-11-15
 
 - Add `primary_topic`, `topics` and `topic_text` to the empty project template.
